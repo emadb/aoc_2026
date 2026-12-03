@@ -1,4 +1,4 @@
-use std::{collections::HashMap};
+use std::{collections::HashMap, time::Instant};
 use advent_of_code::utils::read_input;
 
 const DAY: u8 = 2;
@@ -48,8 +48,11 @@ pub fn part_two(input: &str) -> u64 {
 
 fn main() {
     let input = read_input(DAY);
+    let i = Instant::now();
     println!("Part 1: {}", part_one(&input));
+    println!("{:?}", i.elapsed());
     println!("Part 2: {}", part_two(&input));
+    println!("{:?}", i.elapsed());
 }
 
 #[cfg(test)]

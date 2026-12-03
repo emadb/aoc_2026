@@ -25,8 +25,7 @@ fn main() {
 mod tests {
     use super::*;
 
-    const EXAMPLE: &str = "\
-";
+    const EXAMPLE: &str = "";
 
     #[test]
     fn part_one_example() {
@@ -34,13 +33,13 @@ mod tests {
     }
 
     #[test]
-    fn part_two_example() {
-        assert_eq!(part_two(EXAMPLE), 0);
+    fn part_one_real() {
+        assert_eq!(part_one(&read_input(DAY)), 0);
     }
 
     #[test]
-    fn part_one_real() {
-        assert_eq!(part_one(&read_input(DAY)), 0);
+    fn part_two_example() {
+        assert_eq!(part_two(EXAMPLE), 0);
     }
 
     #[test]
